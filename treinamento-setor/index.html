@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🩺 Farmácia Oncologia - O que estamos fazendo aqui?</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              oncology: {
+                50: "#f0f9ff",
+                500: "#0ea5e9",
+                600: "#0284c7",
+                700: "#0369a1",
+                900: "#1e3a8a",
+              },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-gradient-to-br from-oncology-50 via-white to-blue-50 min-h-screen"
+  >
+    <!-- 🔴 NAVEGAÇÃO FIXA -->
+    <nav
+      class="fixed left-0 top-0 h-full w-72 bg-gradient-to-b from-oncology-900 via-oncology-700 to-oncology-600 text-white p-8 z-50 shadow-2xl overflow-y-auto"
+    >
+      <div class="flex items-center mb-8">
+        <i class="fas fa-pills text-3xl mr-4 text-oncology-400"></i>
+        <h1 class="text-2xl font-bold">FARMÁCIA ONCOLOGIA</h1>
+      </div>
+
+      <ul class="space-y-2 mb-8">
+        <li>
+          <a
+            href="index.html"
+            class="flex items-center p-4 rounded-xl bg-white/10 hover:bg-white/20 transition-all group"
+          >
+            <i class="fas fa-home w-5 mr-3"></i>
+            <span class="font-medium"> Menu Principal</span>
+          </a>
+        </li>
+        <li>
+          <a
+            href="01-o-que-fazemos.html"
+            class="flex items-center p-4 rounded-xl bg-white/20 text-oncology-300 font-semibold"
+          >
+            <i class="fas fa-brain w-5 mr-3"></i>
+            <span>O que fazemos aqui?</span>
+            <i class="fas fa-circle ml-auto text-xs opacity-75"></i>
+          </a>
+        </li>
+        <li>
+          <a
+            href="higienizacao.html"
+            class="flex items-center p-4 rounded-xl hover:bg-white/20 transition-all"
+          >
+            <i class="fas fa-spray-can w-5 mr-3"></i>
+            <span> Higienização</span>
+          </a>
+        </li>
+        <li>
+          <a
+            href="#"
+            class="flex items-center p-4 rounded-xl hover:bg-white/20 transition-all"
+          >
+            <i class="fas fa-tools w-5 mr-3"></i>
+            <span>Estoque [em breve]</span>
+          </a>
+        </li>
+        <li>
+          <a
+            href="#"
+            class="flex items-center p-4 rounded-xl hover:bg-white/20 transition-all"
+          >
+            <i class="fas fa-exclamation-triangle w-5 mr-3"></i>
+            <span>Salinha [em breve]</span>
+          </a>
+        </li>
+      </ul>
+
+      <!-- 💡 DICAS RÁPIDAS -->
+      <div
+        class="bg-white/10 backdrop-blur-sm rounded-2xl p-5 border border-white/20"
+      >
+        <h3 class="font-semibold mb-3 flex items-center">
+          <i class="fas fa-lightbulb text-yellow-400 mr-2"></i>
+          Dicas Importantes
+        </h3>
+        <ul class="text-sm space-y-2">
+          <li class="flex items-center">
+            <i class="fas fa-search text-xs mr-2"></i>
+            <kbd class="px-2 py-1 bg-white/10 rounded">Ctrl+F</kbd> Buscar
+          </li>
+          <li class="flex items-center">
+            <i class="fas fa-download text-xs mr-2"></i>
+            <kbd class="px-2 py-1 bg-white/10 rounded">Ctrl+P</kbd> Imprimir
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- 📱 CONTEÚDO PRINCIPAL -->
+    <main class="ml-72 p-8 max-w-7xl mx-auto">
+      <!-- HEADER -->
+      <header class="mb-12">
+        <div
+          class="flex flex-col sm:flex-row sm:items-center sm:justify-between bg-gradient-to-r from-oncology-600 to-blue-700 text-white p-8 rounded-3xl shadow-2xl"
+        >
+          <div>
+            <h1 class="text-4xl md:text-5xl font-bold mb-2">
+              <i class="fas fa-brain mr-4"></i>
+              O que estamos fazendo aqui?
+            </h1>
+            <p class="text-blue-100 text-lg opacity-90">
+              Você é o <strong>MOTOR</strong> do tratamento oncológico
+            </p>
+          </div>
+          <div class="mt-6 sm:mt-0">
+            <span
+              class="inline-flex items-center px-4 py-2 bg-white/20 backdrop-blur-sm rounded-full text-sm font-medium"
+            >
+              <i class="fas fa-clock mr-2"></i>
+              Última atualização: 27/11/2025
+            </span>
+          </div>
+        </div>
+      </header>
+
+      <!-- 🎯 FLUXO COMPLETO -->
+      <section class="grid gap-8 lg:grid-cols-2">
+        <!-- PASSO 1: MÉDICO -->
+        <div
+          class="group bg-white/80 backdrop-blur-sm p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all border border-white/50"
+        >
+          <div class="flex items-center mb-6">
+            <div
+              class="w-12 h-12 bg-gradient-to-br from-red-500 to-pink-600 rounded-2xl flex items-center justify-center text-white font-bold text-lg mr-4"
+            >
+              1
+            </div>
+            <h2 class="text-2xl font-bold text-gray-800">
+              🏥 Início: Médico + Paciente
+            </h2>
+          </div>
+          <div class="space-y-4 text-gray-700">
+            <div class="flex items-start">
+              <i class="fas fa-stethoscope text-oncology-600 mt-1 mr-3"></i>
+              <div>
+                <strong>Diagnóstico + Protocolo</strong>
+                <p class="text-sm opacity-75 mt-1">
+                  FOLFOX, AC, FOLFIRI, R-CHOP, ABVD, XELOX e etc. • Dose por
+                  peso/altura
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-gradient-to-r from-red-50 to-pink-50 p-4 rounded-2xl border-l-4 border-red-500"
+            >
+              <p class="font-medium text-red-800">
+                <i class="fas fa-exclamation-circle mr-2"></i>
+                <strong>Aqui nasce nossa demanda!</strong>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- PASSO 2: ENFERMAGEM -->
+        <div
+          class="group bg-white/80 backdrop-blur-sm p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all border border-white/50"
+        >
+          <div class="flex items-center mb-6">
+            <div
+              class="w-12 h-12 bg-gradient-to-br from-yellow-500 to-orange-600 rounded-2xl flex items-center justify-center text-white font-bold text-lg mr-4"
+            >
+              2
+            </div>
+            <h2 class="text-2xl font-bold text-gray-800">
+              👩‍⚕️ Ponte: Enfermagem
+            </h2>
+          </div>
+          <div class="space-y-4 text-gray-700">
+            <div class="flex items-start">
+              <i class="fas fa-clipboard-check text-oncology-600 mt-1 mr-3"></i>
+              <div>
+                <strong>Triagem + Acesso Venoso</strong>
+                <p class="text-sm opacity-75 mt-1">
+                  Plaquetas OK? Pressão OK? Febre?
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-gradient-to-r from-yellow-50 to-orange-50 p-4 rounded-2xl border-l-4 border-yellow-500"
+            >
+              <p class="font-medium text-yellow-800">
+                <i class="fas fa-stopwatch mr-2"></i>
+                <strong>🚨 SÓ manipulamos com OK da enfermagem!</strong>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 🧠 CENTRO DE INTELIGÊNCIA -->
+      <section class="mt-12">
+        <div
+          class="bg-gradient-to-r from-oncology-700 to-blue-800 text-white p-10 rounded-3xl shadow-2xl text-center"
+        >
+          <h2 class="text-4xl font-bold mb-4">
+            <i class="fas fa-cogs mr-4"></i>
+            CENTRO DE INTELIGÊNCIA: FARMÁCIA ONCOLOGIA
+          </h2>
+          <p class="text-xl opacity-90 max-w-4xl mx-auto mb-8">
+            <strong>Farmacêutico = Guardião da Segurança</strong><br />
+            <span class="text-blue-200"
+              >Você (Assistente) = Braço Direito Essencial</span
+            >
+          </p>
+        </div>
+      </section>
+
+      <!-- 🎯 SEU PAPEL (FOCO DO TREINAMENTO) -->
+      <section class="mt-12">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">
+          <i class="fas fa-star text-oncology-600 mr-4"></i>
+          ONDE VOCÊ BRILHA: As 3 Frentes do Assistente
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- ESTOQUE -->
+          <div
+            class="group bg-gradient-to-br from-green-500 to-teal-600 text-white p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all cursor-pointer"
+          >
+            <div
+              class="w-20 h-20 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-6 text-3xl"
+            >
+              <i class="fas fa-boxes"></i>
+            </div>
+            <h3
+              class="text-2xl font-bold mb-4 flex justify-center items-center"
+            >
+              📦 ESTOQUE
+            </h3>
+            <ul class="space-y-3 text-sm">
+              <li><i class="fas fa-check-circle mr-2"></i>Controle de Lote</li>
+              <li>
+                <i class="fas fa-check-circle mr-2"></i>Confecção kits para
+                manipulação da medicação
+              </li>
+              <li>
+                <i class="fas fa-check-circle mr-2"></i>Realização de Rotinas
+              </li>
+              <li>
+                <i class="fas fa-check-circle mr-2"></i>Pass-Through
+                higienização
+              </li>
+            </ul>
+          </div>
+
+          <!-- HIGIENIZAÇÃO-->
+          <div
+            class="group bg-gradient-to-br from-blue-500 to-oncology-600 text-white p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all cursor-pointer"
+          >
+            <div
+              class="w-20 h-20 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-6 text-3xl"
+            >
+              <i class="fas fa-spray-can"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-4 text-center">🧼 HIGIENIZAÇÃO</h3>
+            <ul class="space-y-3 text-sm">
+              <li>
+                <i class="fas fa-check-circle mr-2"></i>Álcool 70% em TUDO
+              </li>
+              <li>
+                <i class="fas fa-check-circle mr-2"></i>Conferir Materias e
+                Medicações com a Etiqueta do Paciente
+              </li>
+              <li>
+                <i class="fas fa-check-circle mr-2"></i>Pass-Through manipulação
+              </li>
+              <li><i class="fas fa-check-circle mr-2"></i>Kit Organizado</li>
+            </ul>
+          </div>
+
+          <!-- MANIPULAÇÃO -->
+          <div
+            class="group bg-gradient-to-br from-purple-500 to-pink-600 text-white p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all cursor-pointer"
+          >
+            <div
+              class="w-20 h-20 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-6 text-3xl"
+            >
+              <i class="fas fa-tag"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-4 text-center">🏷️ MANIPULAÇÃO</h3>
+            <ul class="space-y-3 text-sm">
+              <li>
+                <i class="fas fa-check-circle mr-2"></i>Rotulagem 100% Realizada
+                pelo Farmacêutico
+              </li>
+              <li>
+                <i class="fas fa-check-circle mr-2"></i>Abertura de Materias
+              </li>
+              <li>
+                <i class="fas fa-check-circle mr-2"></i>Dupla checagem quando
+                solicitado
+              </li>
+              <li>
+                <i class="fas fa-check-circle mr-2"></i>Após Medicação preparada
+                Levar ao Pass-Through do Atendimento
+              </li>
+            </ul>
+          </div>
+          <!-- SALINHA-->
+          <div
+            class="group bg-gradient-to-br from-violet-400 to-violet-600 text-white p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all cursor-pointer"
+          >
+            <div
+              class="w-20 h-20 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-6 text-3xl"
+            >
+              <i class="fas fa-tag"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-4 text-center">🏷️ SALINHA</h3>
+            <ul class="space-y-3 text-sm">
+              <li>
+                <i class="fas fa-check-circle mr-2"></i>Separação medicações
+                prontas pra uso e que podem ser manipuladas pela enfermagem
+                beira leito
+              </li>
+              <li>
+                <i class="fas fa-check-circle mr-2"></i>Separação de acesso
+                (Acesso Central e Periférico)
+              </li>
+              <li>
+                <i class="fas fa-check-circle mr-2"></i>Guarda e Dispensação das
+                quimioterapias Manipuladas
+              </li>
+              <li>
+                <i class="fas fa-check-circle mr-2"></i>Separação de pré
+                quimioterapias
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 🔥 RESUMO FINAL -->
+      <section
+        class="mt-16 p-10 bg-gradient-to-r from-gray-50 to-oncology-50 rounded-3xl border-2 border-dashed border-oncology-200"
+      >
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-8">
+          <i class="fas fa-bolt text-oncology-600 mr-4"></i>
+          VOCÊ NÃO É "AUXILIAR"
+        </h2>
+        <div class="grid md:grid-cols-3 gap-8 text-center">
+          <div class="p-6">
+            <div class="text-4xl font-bold mb-2">1️⃣</div>
+            <h3 class="font-semibold text-blue-600 mb-2">1ª Barreira</h3>
+            <p class="text-blue-950">Você vê erros que ninguém vê</p>
+          </div>
+          <div class="p-6">
+            <div class="text-4xl font-bold text-green-600 mb-2">2️⃣</div>
+            <h3 class="font-semibold text-gray-800 mb-2">Fluxo</h3>
+            <p class="text-red-600">Sem você = Paciente espera</p>
+          </div>
+          <div class="p-6">
+            <div class="text-4xl font-bold text-blue-600 mb-2">3️⃣</div>
+            <h3 class="font-semibold text-gray-800 mb-2">Segurança</h3>
+            <p class="text-lime-600">Você protege vidas</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+  
+
+    <!-- 🔍 BUSCA GLOBAL -->
+    <script>
+      // Animações suaves
+      document.addEventListener("DOMContentLoaded", () => {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("animate-fade-in");
+            }
+          });
+        });
+
+        document
+          .querySelectorAll(".group")
+          .forEach((el) => observer.observe(el));
+      });
+    </script>
+
+    <style>
+      @keyframes fade-in {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .animate-fade-in {
+        animation: fade-in 0.6s ease-out;
+      }
+      .titulo-frente {
+        @apply text-2xl font-bold mb-4 flex justify-center items-center;
+        width: 100%;
+        padding: 0.75rem 2rem;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 0.75rem;
+        margin: 0 1rem;
+        backdrop-filter: blur(10px);
+      }
+    </style>
+  </body>
+</html>
